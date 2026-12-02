@@ -1,0 +1,253 @@
+export type Borough = "Manhattan" | "Bronx";
+
+export type Building = {
+  id: number;
+  address: string;
+  aka: string | null;
+  borough: Borough;
+  boroughCode: 1 | 2;
+  block: number;
+  lot: number;
+  units: number;
+  hpdRegistration: string;
+  portalDisplayAddress: string | null;
+  priorPeriodFiledOn: string;
+};
+
+/** Annual HPD window. The report covers the prior November 1–October 31. */
+export const FILING_WINDOW = "December 1–31";
+
+/** Period for the filing window that opens December 1, 2026. */
+export const REPORTING_PERIOD = "November 1, 2025 – October 31, 2026";
+
+/** Period covered by the 2026 portal filings already on record. */
+export const PRIOR_PERIOD = "November 2024 – October 2025";
+
+/**
+ * CSR portfolio from the 3.1.26 master list (17 address rows; last modified 2026-07-23).
+ * Prior-period filing dates were read on the HPD portal on 2026-12-01.
+ * No passwords, registration phones, or infestation counts.
+ */
+export const BUILDINGS: readonly Building[] = [
+  {
+    id: 1,
+    address: "233 E 3rd St, NY 10009",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 386,
+    lot: 53,
+    units: 29,
+    hpdRegistration: "105713",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 2,
+    address: "277 W 150th St, NY 10039",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2036,
+    lot: 19,
+    units: 21,
+    hpdRegistration: "108834",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 3,
+    address: "468 W 153rd St, NY 10031",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2067,
+    lot: 60,
+    units: 8,
+    hpdRegistration: "130636",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 4,
+    address: "511 W 184th St, NY 10033",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2156,
+    lot: 25,
+    units: 22,
+    hpdRegistration: "109941",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 5,
+    address: "512 W 151st St, NY 10031",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2082,
+    lot: 43,
+    units: 29,
+    hpdRegistration: "120340",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 6,
+    address: "522 W 136th St, NY 10031",
+    aka: "520 W 136th St",
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 1988,
+    lot: 123,
+    units: 37,
+    hpdRegistration: "113892",
+    portalDisplayAddress: "520 W 136",
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 7,
+    address: "624 W 139th St, NY 10031",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2087,
+    lot: 46,
+    units: 21,
+    hpdRegistration: "102481",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 8,
+    address: "630 W 139th St, NY 10031",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2087,
+    lot: 48,
+    units: 21,
+    hpdRegistration: "101353",
+    portalDisplayAddress: "628 W 139",
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 9,
+    address: "974 St Nicholas Ave, NY 10032",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2109,
+    lot: 18,
+    units: 47,
+    hpdRegistration: "126434",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 10,
+    address: "88 E 111th St, NY 10029",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 1616,
+    lot: 39,
+    units: 28,
+    hpdRegistration: "117352",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-05-12",
+  },
+  {
+    id: 11,
+    address: "524 E 119th St, NY 10035",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 1815,
+    lot: 38,
+    units: 35,
+    hpdRegistration: "117351",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-11-17",
+  },
+  {
+    id: 12,
+    address: "226 W 242nd St, Bronx 10471",
+    aka: null,
+    borough: "Bronx",
+    boroughCode: 2,
+    block: 5776,
+    lot: 614,
+    units: 61,
+    hpdRegistration: "200814",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 13,
+    address: "711 W 180th St, NY 10033",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2176,
+    lot: 149,
+    units: 21,
+    hpdRegistration: "110252",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-05-07",
+  },
+  {
+    id: 14,
+    address: "864 E 149th St, Bronx 10455",
+    aka: null,
+    borough: "Bronx",
+    boroughCode: 2,
+    block: 2600,
+    lot: 159,
+    units: 46,
+    hpdRegistration: "205943",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 15,
+    address: "1065 Summit Ave, Bronx 10452",
+    aka: null,
+    borough: "Bronx",
+    boroughCode: 2,
+    block: 2526,
+    lot: 78,
+    units: 26,
+    hpdRegistration: "205090",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 16,
+    address: "1270 St. Nicholas Ave, NY 10033",
+    aka: null,
+    borough: "Manhattan",
+    boroughCode: 1,
+    block: 2130,
+    lot: 8,
+    units: 43,
+    hpdRegistration: "105631",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+  {
+    id: 17,
+    address: "3111 Heath Ave, Bronx 10463",
+    aka: null,
+    borough: "Bronx",
+    boroughCode: 2,
+    block: 3261,
+    lot: 46,
+    units: 66,
+    hpdRegistration: "209901",
+    portalDisplayAddress: null,
+    priorPeriodFiledOn: "2026-03-19",
+  },
+];

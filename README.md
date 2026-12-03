@@ -13,4 +13,5 @@ Stop and ask a CSR employee before posting an MRI batch, sending mail or a text,
 - [notices](notices/README.md) — the LL151 notice log and its script.
 - [bedbug](bedbug/README.md) — the December HPD bedbug filing list. It does not file on the portal.
 - [pdf-merger](pdf-merger/README.md) — how to run the PDF merger on the office PC.
+- [print](print/README.md) — print renewal leases on the 477, fitted and double-sided.
 - [mri-exports](mri-exports/README.md) — export the PM Building Report, cash deposit detail, and lease attachments.

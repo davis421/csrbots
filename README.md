@@ -11,5 +11,6 @@ Stop and ask Davis before posting an MRI batch, sending mail or a text, or chang
 - [rent-roll](rent-roll/README.md) — a rent roll from a fresh MRI PM Building Report.
 - [occupancy](occupancy/README.md) — occupied, vacant, and expired MRI leases. Read only.
 - [notices](notices/README.md) — LL151 steam notices and which super covers a building.
+- [bedbug](bedbug/README.md) — the December HPD bedbug filing list. It does not file on the portal.
 - [pdf-merger](pdf-merger/README.md) — how to run the PDF merger on the office PC.
 - [mri-exports](mri-exports/README.md) — export the PM Building Report, cash deposit detail, and lease attachments.

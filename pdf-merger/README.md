@@ -13,7 +13,7 @@ Everything runs inside the browser. Documents are never uploaded, saved or sent 
 
 ## Running it on the office PC
 
-1. Open https://pdf.cityskyline.nyc in Chrome or Edge.
+1. Open https://pdf.cityskyline.nyc in Chrome.
 2. If the site is down, open the built page instead: `docs/index.html` from a copy of the `pdfmerger` project (double-click it). It is one self-contained file and works offline.
 3. No install, sign-in or password is needed.
 

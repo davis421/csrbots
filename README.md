@@ -2,7 +2,7 @@
 
 Steps for City Skyline office jobs. Clone this repo on any computer and open the folder for the job. Sign in on that computer yourself. These files do not contain passwords, tenant names, or check amounts.
 
-Stop and ask Davis before posting an MRI batch, sending mail or a text, or changing a lease or rent.
+Stop and ask a CSR employee before posting an MRI batch, sending mail or a text, or changing a lease or rent.
 
 - [checks](checks/README.md) — enter tenant checks. Batches stay unposted.
 - [mail](mail/README.md) — the Mail Sorter script.

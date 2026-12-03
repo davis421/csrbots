@@ -30,16 +30,16 @@ Everything runs inside the browser. Documents are never uploaded, saved or sent 
 2. Drop the current term's RTP-8, DHCR rider and PREF rider (PDF or Word).
 3. Check every item the page lists. Fix anything wrong, then click **Approve**. Changing an item unapproves it.
 4. When every item is approved, click **Download 3 files**.
-5. If the page says the RGB rate is unknown or that the files disagree, stop and ask Davis.
+5. If the page says the RGB rate is unknown or that the files disagree, stop and ask a CSR employee.
 
-These forms are drafts for review. They do not change anything in MRI. Rents and leases in MRI are only changed by Davis.
+These forms are drafts for review. They do not change anything in MRI. Rents and leases in MRI are only changed by a CSR employee.
 
 ## Updating the tool
 
 Changes are made in the `pdfmerger` project, not here: edit `src/app.html` or `src/renew.html`, run `build.ps1` to rebuild `docs/`, then commit. The new RGB order is added each June.
 Test only with made-up PDFs, never real tenant documents.
 
-## ASK DAVIS FIRST
+## ASK A CSR EMPLOYEE FIRST
 
 - Sending a merged PDF or renewal forms to anyone by email or text.
 - Filing anything on a city website (DHCR or other).

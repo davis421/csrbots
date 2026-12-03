@@ -1,6 +1,6 @@
 # Mail
 
-The live script is **Mail Sorter**, signed in as davis@cityskyline.nyc.
+The live script is **Mail Sorter**, signed in as a CSR employee.
 
 https://script.google.com/home/projects/1hA9APi4by7NZLxr6kDMNGM7CEoBxw7cvLpGRFHJJ4-OaFGR_3V4qHlag/edit
 

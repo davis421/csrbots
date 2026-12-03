@@ -22,9 +22,9 @@ A person files each building. The portal home is https://hpdcrmportal.dynamics36
 
 Search by borough name, block, and lot. Do not add leading zeros. If you type an address, spell out Street and Avenue.
 
-The password is already in Ethan's email. Do not type it here, and do not copy it into this repo. If the page says Log On, stop and ask Davis to sign in.
+The password is already in a CSR employee's email. Do not type it here, and do not copy it into this repo. If the page says Log On, stop and ask a CSR employee to sign in.
 
-**ASK DAVIS FIRST** before anyone submits a filing.
+**ASK A CSR EMPLOYEE FIRST** before anyone submits a filing.
 
 ## The 17 buildings
 

@@ -6,7 +6,7 @@ MRI: https://pmx7.cloud.mrisoftware.com/default.asp?WM=Y
 
 ## Before you start
 
-- If MRI shows **Log On** or asks for a Client ID, MRI is signed out. **Stop and ask Davis to sign in.** Never type a password.
+- If MRI shows **Log On** or asks for a Client ID, MRI is signed out. **Stop and ask a CSR employee to sign in.** Never type a password.
 - These steps only read and download. Do not change leases, rents or charges.
 - In Orca, drive the browser with the `orca` command (`orca goto`, `orca snapshot`, `orca click`, `orca eval`, `orca keypress`). Element refs change after each page load, so run `orca snapshot` again before clicking.
 - MRI quirks: fields inside MRI's frames need focus before typing. Checkboxes that ignore clicks: focus them and press Space. Dropdowns: focus and use the arrow keys. Report pop-ups may open as a new tab or be blocked.
@@ -48,9 +48,9 @@ Reading it:
 4. Click **View** to open the PDF and save it. If the pop-up is blocked, open the file link in the same tab instead.
 5. Save it to the Drive as `1. Buildings\{bldg}\Leases\{bldg}-{unit} YYYY-MM-DD.pdf`. MRI is the source of truth for the lease end date.
 
-Uploading a lease into MRI is a separate job. Ask Davis before attaching anything.
+Uploading a lease into MRI is a separate job. Ask a CSR employee before attaching anything.
 
-## ASK DAVIS FIRST
+## ASK A CSR EMPLOYEE FIRST
 
 - Posting an MRI batch (never post one yourself).
 - Sending a text or email, including emailing a report.

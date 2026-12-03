@@ -1,18 +1,18 @@
 # One-building rent roll
 
-How to make a rent roll for one City Skyline building in Davis's format, from MRI's PM Building Report. This is a guide only. It does not change MRI.
+How to make a rent roll for one City Skyline building in the office format, from MRI's PM Building Report. This is a guide only. It does not change MRI.
 
-## ASK DAVIS FIRST
+## ASK A CSR EMPLOYEE FIRST
 
-Stop and ask Davis before you do any of these:
+Stop and ask a CSR employee before you do any of these:
 
 - Editing the live Arrears & Lease Check Google Sheet.
 - Changing a lease, a rent or a charge, in MRI or anywhere else. If a number looks wrong, report it. Do not fix it.
 - Sending mail with the rent roll or about it.
 
-Also: never type a password or sign in for someone. If MRI is signed out, stop and tell Davis.
+Also: never type a password or sign in for someone. If MRI is signed out, stop and tell a CSR employee.
 
-## Davis's layout
+## The layout
 
 One sheet, five columns:
 
@@ -45,13 +45,13 @@ Always use a PM Building Report run today. Do not reuse an old PDF or an old ren
 
 Add up Actual Rent. It must equal the **Total for Property** in the Actual column on that building's page of the PDF, to the cent.
 
-If it does not match, find the row that is off before you save. Do not change a number to force it to match, and do not round. If the report itself looks wrong, tell Davis.
+If it does not match, find the row that is off before you save. Do not change a number to force it to match, and do not round. If the report itself looks wrong, tell a CSR employee.
 
-If someone later changes a cell so it no longer matches the PDF, do not undo it on your own. Note which cells differ and ask Davis.
+If someone later changes a cell so it no longer matches the PDF, do not undo it on your own. Note which cells differ and ask a CSR employee.
 
 ## Where the scheduled MRI emails land
 
-MRI also sends the PM Building Report (all 17 buildings, PDF) by scheduled email to Davis's work inbox, subject **Monthly Arrears Update**:
+MRI also sends the PM Building Report (all 17 buildings, PDF) by scheduled email to the CSR work inbox, subject **Monthly Arrears Update**:
 
 - On the 16th of each month at 7:00 AM.
 - On the last day of each month at 6:00 PM.

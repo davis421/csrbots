@@ -13,7 +13,7 @@ MRI: https://pmx7.cloud.mrisoftware.com/default.asp?WM=Y
 
 ## 1. PM Building Report (arrears, all 17 buildings)
 
-This report also arrives by itself: MRI emails it on the 16th and on the last day of each month, and a script saves it to the Drive folder `Arrears Check\MRI Building Reports`. Run it by hand only when a fresh copy is needed.
+The emailed copy is already saved by the arrears script (`MriInbox.gs`). See [arrears](../arrears/README.md). Run the report by hand only when a fresh copy is needed.
 
 1. Click the **Reports** icon on the left bar, then **My Favorite Reports**, then **PM Building Report**.
 2. Check the options. "Last Run Options" may be someone else's one-building run. Pick the Style **"2026 Master Building List"** (exactly the 17 buildings).
